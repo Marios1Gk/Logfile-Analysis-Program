@@ -6,7 +6,7 @@ error_count = 0
 # Dictionary for errors per hour
 errors_per_hour = {}
 
-# Open and read the logfile
+#  Open the log file and check every line
 with open("server.log", "r") as file:
     for line in file:
 

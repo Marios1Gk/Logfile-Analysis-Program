@@ -1,4 +1,4 @@
-# Initialize counters
+# Set everything to 0 before counting
 info_count = 0
 warning_count = 0
 error_count = 0

@@ -30,7 +30,7 @@ with open("server.log", "r") as file:
             errors_per_hour[hour] += 1
 
 
-# Generate the final report
+# final report
 print("========== LOG FILE REPORT ==========")
 
 print("INFO:", info_count)
